@@ -1,10 +1,13 @@
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Http\Controllers\Public;
+
+
+use App\Http\Controllers\Controller;
 
 use Illuminate\Http\Request;
 
-class LessonController extends Controller
+class ModuleController extends Controller
 {
     /**
      * Display a listing of the resource.

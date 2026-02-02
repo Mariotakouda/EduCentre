@@ -17,7 +17,8 @@ return new class extends Migration
             $table->string('address')->nullable();
             $table->date('birth_date');
             $table->string('educational_level');
-            $table->string('identity_doc')->nullable();
+            $table->enum('identity_doc', ['CI', 'Naissance', 'Passport'])->default('CI');
+            $table->string('lastDiplome');
             $table->timestamps();
         });
     }

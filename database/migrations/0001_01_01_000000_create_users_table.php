@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('password');
             $table->string('phone')->nullable();
             $table->enum('role', ['admin', 'teacher', 'student']);
-            $table->string('photo')->nullable();
+            $table->string('photo');
             $table->timestamps();
         });
 
