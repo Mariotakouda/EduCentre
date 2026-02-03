@@ -11,7 +11,6 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 class Course extends Model {
     protected $fillable = [
         'teacher_id', 
-        'lesson_id', 
         'title', 
         'description', 
         'price', 

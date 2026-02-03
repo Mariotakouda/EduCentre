@@ -14,13 +14,13 @@ class Student extends Model
         'address',
         'birth_date',
         'educational_level',
+        'lastDiplome',
         'identity_doc'
     ];
 
     protected $casts = [
         'birth_date' => 'date',
-        'identity' => identity_docEnum::class,
-
+        'identity_doc' => identity_docEnum::class,
     ];
 
 
